@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="40mm" viewBox="0 0 70 40">
+  <!-- No fill anywhere: the nester has to give the strokes width to get any area at all. -->
+  <path d="M5,20 C5,5 25,5 35,20 C45,35 65,35 65,20" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="35" cy="20" r="4" fill="none" stroke="#0f172a" stroke-width="2"/>
+</svg>

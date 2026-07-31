@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192">
+  <!-- Unitless: the artwork fills 192 px exactly. At 96 DPI that is 50.8 mm;
+       at 72 DPI it is 67.7 mm. Nothing in the file resolves the ambiguity,
+       so the app asks instead of guessing. -->
+  <path d="M96,0 L192,96 L96,192 L0,96 Z" fill="#0891b2"/>
+  <path d="M96,48 L144,96 L96,144 L48,96 Z" fill="#cffafe"/>
+</svg>

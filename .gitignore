@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Runtime state: uploaded artwork, parsed geometry, generated sheets, metadata.
+server/data/
+
+*.log
+.DS_Store
+.env
+.env.local

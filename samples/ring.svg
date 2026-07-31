@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="60mm" viewBox="0 0 60 60">
+  <!-- Compound path: outer circle plus inner circle, even-odd makes the middle a real hole. -->
+  <path fill-rule="evenodd" fill="#d97706"
+        d="M30,2 A28,28 0 1,1 29.99,2 Z
+           M30,18 A12,12 0 1,0 30.01,18 Z"/>
+</svg>

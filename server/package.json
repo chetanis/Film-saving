@@ -1,0 +1,22 @@
+{
+  "name": "server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.6",
+    "clipper-lib": "^6.4.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.2.0",
+    "pdfkit": "^0.16.0",
+    "svg-to-pdfkit": "^0.1.8",
+    "svgpath": "^2.6.0"
+  }
+}

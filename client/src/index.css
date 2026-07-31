@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink-50: #f6f7f9;
+  --color-ink-100: #eceef2;
+  --color-ink-200: #d5d9e2;
+  --color-ink-300: #b0b7c6;
+  --color-ink-400: #848fa5;
+  --color-ink-500: #64708a;
+  --color-ink-600: #4e5871;
+  --color-ink-700: #40485c;
+  --color-ink-800: #373d4e;
+  --color-ink-900: #313543;
+  --color-ink-950: #1e212b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-ink-50);
+  color: var(--color-ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Numeric columns line up when figures are tabular. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
